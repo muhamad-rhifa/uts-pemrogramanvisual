@@ -1,0 +1,116 @@
+/* ===== Body & Font ===== */
+body {
+  background-color: #f4f6f8;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  transition: all 0.3s ease;
+  color: #212529;
+}
+
+/* ===== Header ===== */
+header {
+  background: linear-gradient(120deg, #f60202, #fe0000);
+  color: #fff;
+  text-shadow: 0 1px 3px rgba(0,0,0,0.2);
+  border-bottom: 4px solid #fc0606;
+}
+header h1 { font-size: 2.5rem; }
+header p { font-size: 1.2rem; }
+
+/* ===== Navbar ===== */
+.navbar { padding: 0.8rem 1rem; }
+.navbar .nav-link { font-weight: 500; transition: color 0.2s; }
+.navbar .nav-link:hover { color: #f80505; }
+.navbar .btn { font-size: 0.85rem; }
+
+/* ===== Buttons ===== */
+/* ===== Buttons (Kategori Merah) ===== */
+.btn-outline-primary {
+  border-radius: 30px;
+  padding: 0.4rem 1rem;
+  transition: all 0.3s ease;
+  background-color: #f3eeee; /* merah utama */
+  color: #070707;
+  border: none;
+}
+.btn-outline-primary:hover {
+  background-color: #d50000; /* merah lebih gelap saat hover */
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+}
+
+/* ===== Cards Berita ===== */
+.card {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+.card-img-top {
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+  height: 200px;
+  object-fit: cover;
+}
+.card-body h5 { font-weight: 600; }
+.card-body p { font-size: 0.95rem; color: #555; }
+
+/* ===== Tombol di dalam Card ===== */
+.card-body .btn {
+  background-color: #f60202;   /* warna merah utama */
+  border: none;
+  color: #fff;
+  border-radius: 30px;
+  padding: 0.4rem 1rem;
+  transition: all 0.3s ease;
+}
+
+.card-body .btn:hover {
+  background-color: #d50000;   /* warna merah lebih gelap saat hover */
+  transform: translateY(-2px);
+}
+
+/* ===== Animasi Fade ===== */
+.fade-in { animation: fadeIn 0.8s ease; }
+.fade-out { animation: fadeOut 0.5s ease; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes fadeOut { from { opacity: 1; transform: translateY(0); } to { opacity: 0; transform: translateY(10px); } }
+
+/* ===== Loader ===== */
+#loader { z-index: 1000; }
+
+/* ===== Footer ===== */
+footer {
+  background-color: #1a1a1a;
+  color: #ddd;
+  padding-top: 3rem;
+  padding-bottom: 2rem;
+  font-size: 0.9rem;
+}
+footer h5 { color: #f80707; font-weight: 600; }
+footer a { color: #ddd; transition: color 0.2s; }
+footer a:hover { color: #f60909; text-decoration: none; }
+
+/* ===== Dark Mode ===== */
+body.dark-mode {
+  background-color: #121212;
+  color: #e0e0e0;
+}
+body.dark-mode header { background: linear-gradient(120deg, #1f1f1f, #2c2c2c); color: #fff; border-color: #fd0d0d; }
+body.dark-mode .card { background-color: #1e1e1e; color: #e0e0e0; box-shadow: 0 4px 20px rgba(0,0,0,0.2); }
+body.dark-mode footer { background-color: #111; color: #aaa; }
+body.dark-mode .btn-outline-primary { color: #f60808; border-color: #fd590d; }
+body.dark-mode .btn-outline-primary:hover { background-color: #f20606; color: #fff; }
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  header h1 { font-size: 2rem; }
+  header p { font-size: 1rem; }
+  .card-body p { font-size: 0.9rem; }
+  .navbar .form-control { width: 120px; }
+}
